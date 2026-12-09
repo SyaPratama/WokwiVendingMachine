@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "author": "Tama",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn11",
+      "top": 230,
+      "left": 10,
+      "attrs": { "color": "green", "label": "11" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn12",
+      "top": 230,
+      "left": 90,
+      "attrs": { "color": "green", "label": "12" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn21",
+      "top": 230,
+      "left": 170,
+      "attrs": { "color": "green", "label": "21" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn22",
+      "top": 230,
+      "left": 250,
+      "attrs": { "color": "green", "label": "22" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "coin",
+      "top": 230,
+      "left": 340,
+      "attrs": { "color": "yellow", "label": "KOIN" }
+    },
+    { "type": "chip-vending", "id": "chip1", "top": 0, "left": 450, "attrs": {} }
+  ],
+  "connections": [
+    [ "btn11:1.l", "chip1:SEL11", "green", [] ],
+    [ "btn11:2.l", "uno:GND.1", "black", [ "h0" ] ],
+    [ "btn12:1.l", "chip1:SEL12", "green", [] ],
+    [ "btn12:2.l", "uno:GND.1", "black", [ "h0" ] ],
+    [ "btn21:1.l", "chip1:SEL21", "green", [] ],
+    [ "btn21:2.l", "uno:GND.1", "black", [ "h0" ] ],
+    [ "btn22:1.l", "chip1:SEL22", "green", [] ],
+    [ "btn22:2.l", "uno:GND.1", "black", [ "h0" ] ],
+    [ "coin:1.l", "chip1:COIN", "orange", [] ],
+    [ "coin:2.l", "uno:GND.1", "black", [ "h0" ] ],
+    [ "chip1:DROP", "uno:12", "green", [] ],
+    [ "chip1:TAKE", "uno:13", "blue", [] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Vending Machine Makanan 2x2",
+  "author": "Tama",
+  "pins": [
+    "SEL11",
+    "SEL12",
+    "SEL21",
+    "SEL22",
+    "COIN",
+    "",
+    "TAKE",
+    "DROP",
+    "MOT22",
+    "MOT21",
+    "MOT12",
+    "MOT11"
+  ],
+  "display": {
+    "width": 240,
+    "height": 400
+  },
+  "controls": [
+    {
+      "id": "insertMoney",
+      "label": "Masukkan uang (Rp, geser ke kanan; geser ke 0 = uang kembali)",
+      "type": "range",
+      "min": 0,
+      "max": 20000,
+      "step": 1000
+    },
+    {
+      "id": "selectSlot",
+      "label": "Pilih slot (1=11, 2=12, 3=21, 4=22; kembalikan ke 0 sebelum memilih lagi)",
+      "type": "range",
+      "min": 0,
+      "max": 4,
+      "step": 1
+    },
+    {
+      "id": "takeItem",
+      "label": "Ambil produk dari laci (geser slider)",
+      "type": "range",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    {
+      "id": "restock",
+      "label": "Isi ulang stok (geser slider)",
+      "type": "range",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    }
+  ]
+}
